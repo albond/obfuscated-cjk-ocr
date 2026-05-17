@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=10.0
+fonttools>=4.0
+brotli>=1.0  # optional, only needed to read .woff2 fonts

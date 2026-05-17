@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Build artefacts and generated data
+*.npz
+*.bin
+*.npy
+
+# Fonts (download separately, do not commit licensed font files)
+**/fonts/*.otf
+**/fonts/*.ttf
+**/fonts/*.woff
+**/fonts/*.woff2
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Local experimentation
+scratch/
+out/

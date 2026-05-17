@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Obfuscated CJK OCR — Demo",
+  "version": "0.1.0",
+  "description": "Educational demo of the occupancy-grid + density cascade for recognising rendered CJK glyphs. Operates only inside its own popup; does not read or modify any web page.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Obfuscated CJK OCR Demo"
+  }
+}

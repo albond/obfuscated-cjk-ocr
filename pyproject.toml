@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obfuscated-cjk-ocr"
+version = "0.1.0"
+description = "OCR for CJK characters from obfuscated web fonts via an occupancy + density cascade"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "albond" }]
+requires-python = ">=3.10"
+keywords = ["ocr", "cjk", "fonts", "computer-vision", "font-obfuscation"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "numpy>=1.24",
+    "Pillow>=10.0",
+    "fonttools>=4.0",
+]
+
+[project.optional-dependencies]
+woff2 = ["brotli>=1.0"]  # required to read .woff2 obfuscated fonts
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["obfuscated_cjk_ocr*"]
+exclude = ["examples*", "docs*", "chrome_extension*"]

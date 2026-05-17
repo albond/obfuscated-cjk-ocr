@@ -1,0 +1,42 @@
+[
+  {
+    "primary": "日",
+    "alternative": "曰",
+    "region": "centre",
+    "threshold": 0.40,
+    "prefer_alternative_when_below": true,
+    "note": "日 (sun) has two interior horizontal strokes; 曰 (to say) has only one and is wider. Centre density is lower in 曰."
+  },
+  {
+    "primary": "万",
+    "alternative": "方",
+    "region": "top_quarter",
+    "threshold": 0.30,
+    "prefer_alternative_when_below": false,
+    "note": "方 has a leading dot above the horizontal; 万 has no top stroke. Higher top-quarter density indicates 方."
+  },
+  {
+    "primary": "个",
+    "alternative": "介",
+    "region": "bottom_quarter",
+    "threshold": 0.35,
+    "prefer_alternative_when_below": false,
+    "note": "介 has two diagonal strokes below the cross; 个 has only one descending stroke. Higher bottom density indicates 介."
+  },
+  {
+    "primary": "土",
+    "alternative": "士",
+    "region": "top_quarter",
+    "threshold": 0.32,
+    "prefer_alternative_when_below": false,
+    "note": "士 has a longer top horizontal than 土. Higher top-quarter density indicates 士."
+  },
+  {
+    "primary": "未",
+    "alternative": "末",
+    "region": "top_quarter",
+    "threshold": 0.30,
+    "prefer_alternative_when_below": false,
+    "note": "末 has a longer upper horizontal than 未. Higher top-quarter density indicates 末."
+  }
+]
