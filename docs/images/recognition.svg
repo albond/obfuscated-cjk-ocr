@@ -3,27 +3,27 @@
      font-family="ui-monospace, 'SF Mono', Menlo, monospace">
 <defs>
   <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#0a0f1f"/>
-    <stop offset="100%" stop-color="#06091a"/>
+    <stop offset="0%" stop-color="#152547"/>
+    <stop offset="100%" stop-color="#0e1c38"/>
   </linearGradient>
 
   <radialGradient id="cyanRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
   </radialGradient>
 
   <radialGradient id="magentaRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ff44aa" stop-opacity="0.45"/>
+    <stop offset="0%" stop-color="#ff44aa" stop-opacity="0.55"/>
     <stop offset="100%" stop-color="#ff44aa" stop-opacity="0"/>
   </radialGradient>
 
   <radialGradient id="amberRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#ffaa33" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M 40 0 H 0 V 40" fill="none" stroke="#102040" stroke-width="0.4" opacity="0.5"/>
+    <path d="M 40 0 H 0 V 40" fill="none" stroke="#2a4068" stroke-width="0.6" opacity="0.6"/>
   </pattern>
 
   <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
@@ -52,24 +52,27 @@
   <!-- Background -->
   <rect width="1200" height="620" fill="url(#bgGrad)"/>
   <rect width="1200" height="620" fill="url(#gridPattern)"/>
+  <!-- Outer frame — makes the SVG stand out from any host page background -->
+  <rect x="1.5" y="1.5" width="1197" height="617" fill="none"
+        stroke="#4a6890" stroke-width="2" opacity="0.85"/>
 
   <!-- Header -->
   <text x="600" y="42" text-anchor="middle" font-size="11" fill="#00d4ff"
-        letter-spacing="6" opacity="0.75">
+        letter-spacing="6" opacity="0.85">
     [  R E C O G N I T I O N   C A S C A D E  ]
   </text>
-  <line x1="100" y1="58" x2="1100" y2="58" stroke="#0e2440" stroke-width="1"/>
+  <line x1="100" y1="58" x2="1100" y2="58" stroke="#284260" stroke-width="1"/>
 
   <!-- ========== PANEL 1: OBFUSCATED INPUT ========== -->
   <g transform="translate(40, 80)">
-    <text x="160" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="160" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       01  //  OBFUSCATED  INPUT
     </text>
-    <line x1="40" y1="35" x2="280" y2="35" stroke="#0e2440"/>
+    <line x1="40" y1="35" x2="280" y2="35" stroke="#284260"/>
 
     <ellipse cx="160" cy="185" rx="115" ry="115" fill="url(#cyanRadial)"/>
 
-    <rect x="60" y="80" width="200" height="200" fill="#080d1c"
+    <rect x="60" y="80" width="200" height="200" fill="#0c1830"
           stroke="#00d4ff" stroke-width="0.8" stroke-opacity="0.6"/>
     <path d="M60 92 L60 80 L72 80" fill="none" stroke="#00d4ff" stroke-width="1.5"/><path d="M248 80 L260 80 L260 92" fill="none" stroke="#00d4ff" stroke-width="1.5"/><path d="M60 268 L60 280 L72 280" fill="none" stroke="#00d4ff" stroke-width="1.5"/><path d="M248 280 L260 280 L260 268" fill="none" stroke="#00d4ff" stroke-width="1.5"/>
 
@@ -84,7 +87,7 @@
           letter-spacing="3" filter="url(#glowSoft)">
       U+E5F2
     </text>
-    <text x="160" y="378" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="3">
+    <text x="160" y="378" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="3">
       (  UNALLOCATED  ·  PRIVATE  USE  AREA  )
     </text>
   </g>
@@ -100,10 +103,10 @@
 
   <!-- ========== PANEL 2: FEATURE EXTRACTION ========== -->
   <g transform="translate(420, 80)">
-    <text x="180" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="180" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       02  //  FEATURE  EXTRACTION
     </text>
-    <line x1="40" y1="35" x2="320" y2="35" stroke="#0e2440"/>
+    <line x1="40" y1="35" x2="320" y2="35" stroke="#284260"/>
 
     <!-- Occupancy 12x12 -->
     <g transform="translate(30, 80)">
@@ -111,7 +114,7 @@
         OCCUPANCY · 12×12
       </text>
       <g transform="translate(0, 0)">
-        <rect x="-3" y="-3" width="126" height="126" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+        <rect x="-3" y="-3" width="126" height="126" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="0" y="0" width="9" height="9" fill="#0e1830" opacity="0.5"/>
   <rect x="10" y="0" width="9" height="9" fill="#0e1830" opacity="0.5"/>
   <rect x="20" y="0" width="9" height="9" fill="#0e1830" opacity="0.5"/>
@@ -260,7 +263,7 @@
       <text x="60" y="142" text-anchor="middle" font-size="8" fill="#7a9cdc" letter-spacing="2">
         BINARY  ·  STAGE 1
       </text>
-      <text x="60" y="156" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="60" y="156" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         HAMMING vs ~30k REFS
       </text>
     </g>
@@ -271,7 +274,7 @@
         DENSITY · 16×16
       </text>
       <g transform="translate(0, 0)">
-        <rect x="-3" y="-3" width="134" height="134" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+        <rect x="-3" y="-3" width="134" height="134" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="0" y="0" width="7" height="7" fill="#0e1830" opacity="0.40"/>
   <rect x="8" y="0" width="7" height="7" fill="#0e1830" opacity="0.40"/>
   <rect x="16" y="0" width="7" height="7" fill="#0e1830" opacity="0.40"/>
@@ -532,18 +535,18 @@
       <text x="64" y="142" text-anchor="middle" font-size="8" fill="#7a9cdc" letter-spacing="2">
         FLOAT32  ·  STAGE 2
       </text>
-      <text x="64" y="156" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="64" y="156" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         L2  ON TOP-40
       </text>
     </g>
 
     <!-- Stage pipeline indicator -->
     <g transform="translate(20, 290)">
-      <rect x="0" y="0" width="340" height="50" fill="#0a1024" stroke="#1a2842" stroke-width="0.6"/>
+      <rect x="0" y="0" width="340" height="50" fill="#0e1830" stroke="#2a3e60" stroke-width="0.6"/>
       <text x="170" y="22" text-anchor="middle" font-size="9" fill="#7a9cdc" letter-spacing="3">
         STAGE 1  →  TOP-40  →  STAGE 2  →  BEST  MATCH
       </text>
-      <text x="170" y="40" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="170" y="40" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         ≈  2-4 ms  per  query
       </text>
     </g>
@@ -560,43 +563,43 @@
 
   <!-- ========== PANEL 3: RANKED MATCH ========== -->
   <g transform="translate(900, 80)">
-    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       03  //  RANKED  CANDIDATES
     </text>
-    <line x1="-40" y1="35" x2="280" y2="35" stroke="#0e2440"/>
+    <line x1="-40" y1="35" x2="280" y2="35" stroke="#284260"/>
 
     <g transform="translate(0, 60)">
       
     <g transform="translate(0, 0)">
       <ellipse cx="60" cy="20" rx="80" ry="22" fill="url(#magentaRadial)"/>
-      <rect x="0" y="0" width="240" height="38" fill="#1a0a1a" stroke="#ff44aa" stroke-width="1.2"/>
+      <rect x="0" y="0" width="240" height="38" fill="#2a1424" stroke="#ff44aa" stroke-width="1.2"/>
       <text x="18" y="25" font-size="13" fill="#ffaadd" letter-spacing="2">▶ 01</text>
       <text x="115" y="29" font-size="28" font-family="serif" fill="#ffaadd" filter="url(#glowSoft)">中</text>
       <text x="226" y="25" text-anchor="end" font-size="11" fill="#cc88bb" letter-spacing="1">d = 0.0023</text>
     </g>
     <g transform="translate(0, 42)" opacity="0.7">
-      <rect x="0" y="0" width="240" height="38" fill="#0d111e" stroke="#1a2842" stroke-width="0.8"/>
-      <text x="18" y="25" font-size="11" fill="#5a7c9c" letter-spacing="2">  02</text>
+      <rect x="0" y="0" width="240" height="38" fill="#11182a" stroke="#2a3e60" stroke-width="0.8"/>
+      <text x="18" y="25" font-size="11" fill="#8ba8cc" letter-spacing="2">  02</text>
       <text x="115" y="28" font-size="22" font-family="serif" fill="#8aa6cc">申</text>
-      <text x="226" y="25" text-anchor="end" font-size="11" fill="#5a7c9c" letter-spacing="1">d = 0.4127</text>
+      <text x="226" y="25" text-anchor="end" font-size="11" fill="#8ba8cc" letter-spacing="1">d = 0.4127</text>
     </g>
     <g transform="translate(0, 84)" opacity="0.7">
-      <rect x="0" y="0" width="240" height="38" fill="#0d111e" stroke="#1a2842" stroke-width="0.8"/>
-      <text x="18" y="25" font-size="11" fill="#5a7c9c" letter-spacing="2">  03</text>
+      <rect x="0" y="0" width="240" height="38" fill="#11182a" stroke="#2a3e60" stroke-width="0.8"/>
+      <text x="18" y="25" font-size="11" fill="#8ba8cc" letter-spacing="2">  03</text>
       <text x="115" y="28" font-size="22" font-family="serif" fill="#8aa6cc">由</text>
-      <text x="226" y="25" text-anchor="end" font-size="11" fill="#5a7c9c" letter-spacing="1">d = 0.5984</text>
+      <text x="226" y="25" text-anchor="end" font-size="11" fill="#8ba8cc" letter-spacing="1">d = 0.5984</text>
     </g>
     <g transform="translate(0, 126)" opacity="0.7">
-      <rect x="0" y="0" width="240" height="38" fill="#0d111e" stroke="#1a2842" stroke-width="0.8"/>
-      <text x="18" y="25" font-size="11" fill="#5a7c9c" letter-spacing="2">  04</text>
+      <rect x="0" y="0" width="240" height="38" fill="#11182a" stroke="#2a3e60" stroke-width="0.8"/>
+      <text x="18" y="25" font-size="11" fill="#8ba8cc" letter-spacing="2">  04</text>
       <text x="115" y="28" font-size="22" font-family="serif" fill="#8aa6cc">田</text>
-      <text x="226" y="25" text-anchor="end" font-size="11" fill="#5a7c9c" letter-spacing="1">d = 0.7012</text>
+      <text x="226" y="25" text-anchor="end" font-size="11" fill="#8ba8cc" letter-spacing="1">d = 0.7012</text>
     </g>
     <g transform="translate(0, 168)" opacity="0.7">
-      <rect x="0" y="0" width="240" height="38" fill="#0d111e" stroke="#1a2842" stroke-width="0.8"/>
-      <text x="18" y="25" font-size="11" fill="#5a7c9c" letter-spacing="2">  05</text>
+      <rect x="0" y="0" width="240" height="38" fill="#11182a" stroke="#2a3e60" stroke-width="0.8"/>
+      <text x="18" y="25" font-size="11" fill="#8ba8cc" letter-spacing="2">  05</text>
       <text x="115" y="28" font-size="22" font-family="serif" fill="#8aa6cc">甲</text>
-      <text x="226" y="25" text-anchor="end" font-size="11" fill="#5a7c9c" letter-spacing="1">d = 0.8233</text>
+      <text x="226" y="25" text-anchor="end" font-size="11" fill="#8ba8cc" letter-spacing="1">d = 0.8233</text>
     </g>
     </g>
 
@@ -619,7 +622,7 @@
   </g>
 
   <!-- Decorative metrics readout (bottom) -->
-  <g transform="translate(40, 575)" font-size="8" fill="#3a5474" letter-spacing="2">
+  <g transform="translate(40, 575)" font-size="8" fill="#6a85a8" letter-spacing="2">
     <text x="0" y="0">SYS · OBFUSCATED-CJK-OCR · CASCADE · v1</text>
     <text x="1120" y="0" text-anchor="end">ACCURACY ≈ 99.96%  ·  LATENCY ≈ 2-4 ms</text>
   </g>

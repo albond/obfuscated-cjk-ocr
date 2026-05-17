@@ -3,27 +3,27 @@
      font-family="ui-monospace, 'SF Mono', Menlo, monospace">
 <defs>
   <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#0a0f1f"/>
-    <stop offset="100%" stop-color="#06091a"/>
+    <stop offset="0%" stop-color="#152547"/>
+    <stop offset="100%" stop-color="#0e1c38"/>
   </linearGradient>
 
   <radialGradient id="cyanRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
   </radialGradient>
 
   <radialGradient id="magentaRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ff44aa" stop-opacity="0.45"/>
+    <stop offset="0%" stop-color="#ff44aa" stop-opacity="0.55"/>
     <stop offset="100%" stop-color="#ff44aa" stop-opacity="0"/>
   </radialGradient>
 
   <radialGradient id="amberRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#ffaa33" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M 40 0 H 0 V 40" fill="none" stroke="#102040" stroke-width="0.4" opacity="0.5"/>
+    <path d="M 40 0 H 0 V 40" fill="none" stroke="#2a4068" stroke-width="0.6" opacity="0.6"/>
   </pattern>
 
   <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
@@ -51,23 +51,26 @@
 
   <rect width="1200" height="460" fill="url(#bgGrad)"/>
   <rect width="1200" height="460" fill="url(#gridPattern)"/>
+  <!-- Outer frame — makes the SVG stand out from any host page background -->
+  <rect x="1.5" y="1.5" width="1197" height="457" fill="none"
+        stroke="#9a7440" stroke-width="2" opacity="0.85"/>
 
   <!-- Header -->
   <text x="600" y="42" text-anchor="middle" font-size="11" fill="#ffaa33"
-        letter-spacing="6" opacity="0.75">
+        letter-spacing="6" opacity="0.85">
     [  R E F E R E N C E   T A B L E   B U I L D  ]
   </text>
-  <line x1="100" y1="58" x2="1100" y2="58" stroke="#3a2a10" stroke-width="1"/>
+  <line x1="100" y1="58" x2="1100" y2="58" stroke="#5c4220" stroke-width="1"/>
 
   <!-- ========== STAGE 1: SOURCE FONT ========== -->
   <g transform="translate(30, 90)">
-    <text x="100" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="100" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       01  //  REFERENCE  FONT
     </text>
-    <line x1="20" y1="35" x2="180" y2="35" stroke="#3a2a10"/>
+    <line x1="20" y1="35" x2="180" y2="35" stroke="#5c4220"/>
 
     <ellipse cx="100" cy="155" rx="90" ry="80" fill="url(#amberRadial)"/>
-    <rect x="40" y="80" width="120" height="160" fill="#1a1208" stroke="#ffaa33"
+    <rect x="40" y="80" width="120" height="160" fill="#2c1e0e" stroke="#ffaa33"
           stroke-width="0.8" stroke-opacity="0.6"/>
     <path d="M40 90 L40 80 L50 80" fill="none" stroke="#ffaa33" stroke-width="1.5"/><path d="M150 80 L160 80 L160 90" fill="none" stroke="#ffaa33" stroke-width="1.5"/><path d="M40 230 L40 240 L50 240" fill="none" stroke="#ffaa33" stroke-width="1.5"/><path d="M150 240 L160 240 L160 230" fill="none" stroke="#ffaa33" stroke-width="1.5"/>
 
@@ -93,15 +96,15 @@
 
   <!-- ========== STAGE 2: PER-CODEPOINT ========== -->
   <g transform="translate(290, 90)">
-    <text x="280" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="280" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       02  //  RENDER  +  GRID  EXTRACTION  ·  U+4E00 .. U+9FFF
     </text>
-    <line x1="40" y1="35" x2="520" y2="35" stroke="#0e2440"/>
+    <line x1="40" y1="35" x2="520" y2="35" stroke="#284260"/>
 
     <g transform="translate(0, 60)">
       
     <g>
-      <rect x="17" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="17" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="20" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="26" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="32" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -248,12 +251,12 @@
   <rect x="86" y="96" width="5" height="5" fill="#00d4ff" opacity="1.0"/>
       <text x="56" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">一</text>
-      <text x="56" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="56" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+4E00
       </text>
     </g>
     <g>
-      <rect x="147" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="147" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="150" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="156" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="162" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -400,12 +403,12 @@
   <rect x="216" y="96" width="5" height="5" fill="#0e1830" opacity="0.5"/>
       <text x="186" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">中</text>
-      <text x="186" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="186" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+4E2D
       </text>
     </g>
     <g>
-      <rect x="277" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="277" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="280" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="286" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="292" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -552,12 +555,12 @@
   <rect x="346" y="96" width="5" height="5" fill="#00d4ff" opacity="1.0"/>
       <text x="316" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">山</text>
-      <text x="316" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="316" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+5C71
       </text>
     </g>
     <g>
-      <rect x="407" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="407" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="410" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="416" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="422" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -704,12 +707,12 @@
   <rect x="476" y="96" width="5" height="5" fill="#0e1830" opacity="0.5"/>
       <text x="446" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">木</text>
-      <text x="446" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="446" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+6728
       </text>
     </g>
     <g>
-      <rect x="537" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="537" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="540" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="546" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="552" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -856,12 +859,12 @@
   <rect x="606" y="96" width="5" height="5" fill="#0e1830" opacity="0.5"/>
       <text x="576" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">水</text>
-      <text x="576" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="576" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+6C34
       </text>
     </g>
     <g>
-      <rect x="667" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="667" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="670" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="676" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="682" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -1008,12 +1011,12 @@
   <rect x="736" y="96" width="5" height="5" fill="#0e1830" opacity="0.5"/>
       <text x="706" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">火</text>
-      <text x="706" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="706" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+706B
       </text>
     </g>
     <g>
-      <rect x="797" y="27" width="78" height="78" fill="#070b1a" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
+      <rect x="797" y="27" width="78" height="78" fill="#0a1428" stroke="#00d4ff" stroke-width="0.6" stroke-opacity="0.6"/>
   <rect x="800" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="806" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
   <rect x="812" y="30" width="5" height="5" fill="#0e1830" opacity="0.5"/>
@@ -1160,13 +1163,13 @@
   <rect x="866" y="96" width="5" height="5" fill="#00d4ff" opacity="1.0"/>
       <text x="836" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">土</text>
-      <text x="836" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="836" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+571F
       </text>
     </g>
     </g>
 
-    <text x="280" y="245" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="280" y="245" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       … repeated for every CJK codepoint  ·  ~30 000 entries  ·  ~60 s wall time
     </text>
   </g>
@@ -1182,13 +1185,13 @@
 
   <!-- ========== STAGE 3: OUTPUT ARCHIVE ========== -->
   <g transform="translate(920, 90)">
-    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       03  //  REFERENCE  ARCHIVE
     </text>
-    <line x1="0" y1="35" x2="240" y2="35" stroke="#0e2440"/>
+    <line x1="0" y1="35" x2="240" y2="35" stroke="#284260"/>
 
     <ellipse cx="120" cy="155" rx="100" ry="80" fill="url(#cyanRadial)"/>
-    <rect x="40" y="80" width="160" height="160" fill="#080d1c" stroke="#00d4ff"
+    <rect x="40" y="80" width="160" height="160" fill="#0c1830" stroke="#00d4ff"
           stroke-width="0.8" stroke-opacity="0.6"/>
     <path d="M40 90 L40 80 L50 80" fill="none" stroke="#00d4ff" stroke-width="1.5"/><path d="M190 80 L200 80 L200 90" fill="none" stroke="#00d4ff" stroke-width="1.5"/><path d="M40 230 L40 240 L50 240" fill="none" stroke="#00d4ff" stroke-width="1.5"/><path d="M190 240 L200 240 L200 230" fill="none" stroke="#00d4ff" stroke-width="1.5"/>
 
@@ -1198,13 +1201,13 @@
     <text x="120" y="195" text-anchor="middle" font-size="11" fill="#a0d8ff" letter-spacing="2">
       ref_tables.npz
     </text>
-    <text x="120" y="213" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+    <text x="120" y="213" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
       ~30k entries  ·  ~30 MB
     </text>
   </g>
 
   <!-- Footer -->
-  <g transform="translate(40, 425)" font-size="8" fill="#3a5474" letter-spacing="2">
+  <g transform="translate(40, 425)" font-size="8" fill="#6a85a8" letter-spacing="2">
     <text x="0" y="0">BUILD · OBFUSCATED-CJK-OCR · ONE-TIME · OFFLINE</text>
     <text x="1120" y="0" text-anchor="end">12×12 OCCUPANCY · 16×16 DENSITY</text>
   </g>

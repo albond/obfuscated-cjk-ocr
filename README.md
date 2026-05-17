@@ -4,7 +4,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-blue.svg">
   <img alt="Status: research" src="https://img.shields.io/badge/status-research-orange.svg">
-  <img alt="Package: pip installable" src="https://img.shields.io/badge/pip-install%20-e%20.-blue.svg">
+  <img alt="Install: pip install -e ." src="https://img.shields.io/badge/install-pip%20install%20--e%20.-blue.svg">
   <img alt="Accuracy" src="https://img.shields.io/badge/accuracy-~99.96%25-brightgreen.svg">
   <img alt="Speed" src="https://img.shields.io/badge/speed-~2--4ms%20per%20glyph-blueviolet.svg">
 </p>

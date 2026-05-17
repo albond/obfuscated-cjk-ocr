@@ -79,27 +79,27 @@ def occupancy_grid(bitmap: np.ndarray, gs: int, threshold: float = 0.5) -> np.nd
 
 SVG_DEFS = """<defs>
   <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#0a0f1f"/>
-    <stop offset="100%" stop-color="#06091a"/>
+    <stop offset="0%" stop-color="#152547"/>
+    <stop offset="100%" stop-color="#0e1c38"/>
   </linearGradient>
 
   <radialGradient id="cyanRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
   </radialGradient>
 
   <radialGradient id="magentaRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ff44aa" stop-opacity="0.45"/>
+    <stop offset="0%" stop-color="#ff44aa" stop-opacity="0.55"/>
     <stop offset="100%" stop-color="#ff44aa" stop-opacity="0"/>
   </radialGradient>
 
   <radialGradient id="amberRadial" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#ffaa33" stop-opacity="0"/>
   </radialGradient>
 
   <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M 40 0 H 0 V 40" fill="none" stroke="#102040" stroke-width="0.4" opacity="0.5"/>
+    <path d="M 40 0 H 0 V 40" fill="none" stroke="#2a4068" stroke-width="0.6" opacity="0.6"/>
   </pattern>
 
   <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
@@ -143,7 +143,7 @@ def render_occupancy_svg(grid: np.ndarray, x0: int, y0: int, cell: int = 10,
     parts = []
     gs = grid.shape[0]
     parts.append(f'<rect x="{x0 - 3}" y="{y0 - 3}" width="{gs * cell + 6}" '
-                 f'height="{gs * cell + 6}" fill="#070b1a" stroke="#00d4ff" '
+                 f'height="{gs * cell + 6}" fill="#0a1428" stroke="#00d4ff" '
                  f'stroke-width="0.6" stroke-opacity="0.6"/>')
     for r in range(gs):
         for c in range(gs):
@@ -162,7 +162,7 @@ def render_density_svg(grid: np.ndarray, x0: int, y0: int, cell: int = 8) -> str
     parts = []
     gs = grid.shape[0]
     parts.append(f'<rect x="{x0 - 3}" y="{y0 - 3}" width="{gs * cell + 6}" '
-                 f'height="{gs * cell + 6}" fill="#070b1a" stroke="#00d4ff" '
+                 f'height="{gs * cell + 6}" fill="#0a1428" stroke="#00d4ff" '
                  f'stroke-width="0.6" stroke-opacity="0.6"/>')
     for r in range(gs):
         for c in range(gs):
@@ -213,7 +213,7 @@ def build_recognition_svg(char: str = "中") -> str:
             block = f'''
     <g transform="translate(0, {y})">
       <ellipse cx="60" cy="20" rx="80" ry="22" fill="url(#magentaRadial)"/>
-      <rect x="0" y="0" width="240" height="38" fill="#1a0a1a" stroke="#ff44aa" stroke-width="1.2"/>
+      <rect x="0" y="0" width="240" height="38" fill="#2a1424" stroke="#ff44aa" stroke-width="1.2"/>
       <text x="18" y="25" font-size="13" fill="#ffaadd" letter-spacing="2">▶ 01</text>
       <text x="115" y="29" font-size="28" font-family="serif" fill="#ffaadd" filter="url(#glowSoft)">{ch}</text>
       <text x="226" y="25" text-anchor="end" font-size="11" fill="#cc88bb" letter-spacing="1">d = {d:.4f}</text>
@@ -221,10 +221,10 @@ def build_recognition_svg(char: str = "中") -> str:
         else:
             block = f'''
     <g transform="translate(0, {y})" opacity="0.7">
-      <rect x="0" y="0" width="240" height="38" fill="#0d111e" stroke="#1a2842" stroke-width="0.8"/>
-      <text x="18" y="25" font-size="11" fill="#5a7c9c" letter-spacing="2">  {i + 1:02d}</text>
+      <rect x="0" y="0" width="240" height="38" fill="#11182a" stroke="#2a3e60" stroke-width="0.8"/>
+      <text x="18" y="25" font-size="11" fill="#8ba8cc" letter-spacing="2">  {i + 1:02d}</text>
       <text x="115" y="28" font-size="22" font-family="serif" fill="#8aa6cc">{ch}</text>
-      <text x="226" y="25" text-anchor="end" font-size="11" fill="#5a7c9c" letter-spacing="1">d = {d:.4f}</text>
+      <text x="226" y="25" text-anchor="end" font-size="11" fill="#8ba8cc" letter-spacing="1">d = {d:.4f}</text>
     </g>'''
         cand_blocks.append(block)
     cand_svg = "".join(cand_blocks)
@@ -237,24 +237,27 @@ def build_recognition_svg(char: str = "中") -> str:
   <!-- Background -->
   <rect width="1200" height="620" fill="url(#bgGrad)"/>
   <rect width="1200" height="620" fill="url(#gridPattern)"/>
+  <!-- Outer frame — makes the SVG stand out from any host page background -->
+  <rect x="1.5" y="1.5" width="1197" height="617" fill="none"
+        stroke="#4a6890" stroke-width="2" opacity="0.85"/>
 
   <!-- Header -->
   <text x="600" y="42" text-anchor="middle" font-size="11" fill="#00d4ff"
-        letter-spacing="6" opacity="0.75">
+        letter-spacing="6" opacity="0.85">
     [  R E C O G N I T I O N   C A S C A D E  ]
   </text>
-  <line x1="100" y1="58" x2="1100" y2="58" stroke="#0e2440" stroke-width="1"/>
+  <line x1="100" y1="58" x2="1100" y2="58" stroke="#284260" stroke-width="1"/>
 
   <!-- ========== PANEL 1: OBFUSCATED INPUT ========== -->
   <g transform="translate(40, 80)">
-    <text x="160" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="160" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       01  //  OBFUSCATED  INPUT
     </text>
-    <line x1="40" y1="35" x2="280" y2="35" stroke="#0e2440"/>
+    <line x1="40" y1="35" x2="280" y2="35" stroke="#284260"/>
 
     <ellipse cx="160" cy="185" rx="115" ry="115" fill="url(#cyanRadial)"/>
 
-    <rect x="60" y="80" width="200" height="200" fill="#080d1c"
+    <rect x="60" y="80" width="200" height="200" fill="#0c1830"
           stroke="#00d4ff" stroke-width="0.8" stroke-opacity="0.6"/>
     {corner_brackets(60, 80, 200, 200, "#00d4ff", size=12)}
 
@@ -269,7 +272,7 @@ def build_recognition_svg(char: str = "中") -> str:
           letter-spacing="3" filter="url(#glowSoft)">
       U+E5F2
     </text>
-    <text x="160" y="378" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="3">
+    <text x="160" y="378" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="3">
       (  UNALLOCATED  ·  PRIVATE  USE  AREA  )
     </text>
   </g>
@@ -285,10 +288,10 @@ def build_recognition_svg(char: str = "中") -> str:
 
   <!-- ========== PANEL 2: FEATURE EXTRACTION ========== -->
   <g transform="translate(420, 80)">
-    <text x="180" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="180" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       02  //  FEATURE  EXTRACTION
     </text>
-    <line x1="40" y1="35" x2="320" y2="35" stroke="#0e2440"/>
+    <line x1="40" y1="35" x2="320" y2="35" stroke="#284260"/>
 
     <!-- Occupancy 12x12 -->
     <g transform="translate(30, 80)">
@@ -301,7 +304,7 @@ def build_recognition_svg(char: str = "中") -> str:
       <text x="60" y="142" text-anchor="middle" font-size="8" fill="#7a9cdc" letter-spacing="2">
         BINARY  ·  STAGE 1
       </text>
-      <text x="60" y="156" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="60" y="156" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         HAMMING vs ~30k REFS
       </text>
     </g>
@@ -317,18 +320,18 @@ def build_recognition_svg(char: str = "中") -> str:
       <text x="64" y="142" text-anchor="middle" font-size="8" fill="#7a9cdc" letter-spacing="2">
         FLOAT32  ·  STAGE 2
       </text>
-      <text x="64" y="156" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="64" y="156" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         L2  ON TOP-40
       </text>
     </g>
 
     <!-- Stage pipeline indicator -->
     <g transform="translate(20, 290)">
-      <rect x="0" y="0" width="340" height="50" fill="#0a1024" stroke="#1a2842" stroke-width="0.6"/>
+      <rect x="0" y="0" width="340" height="50" fill="#0e1830" stroke="#2a3e60" stroke-width="0.6"/>
       <text x="170" y="22" text-anchor="middle" font-size="9" fill="#7a9cdc" letter-spacing="3">
         STAGE 1  →  TOP-40  →  STAGE 2  →  BEST  MATCH
       </text>
-      <text x="170" y="40" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="170" y="40" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         ≈  2-4 ms  per  query
       </text>
     </g>
@@ -345,10 +348,10 @@ def build_recognition_svg(char: str = "中") -> str:
 
   <!-- ========== PANEL 3: RANKED MATCH ========== -->
   <g transform="translate(900, 80)">
-    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       03  //  RANKED  CANDIDATES
     </text>
-    <line x1="-40" y1="35" x2="280" y2="35" stroke="#0e2440"/>
+    <line x1="-40" y1="35" x2="280" y2="35" stroke="#284260"/>
 
     <g transform="translate(0, 60)">
       {cand_svg}
@@ -373,7 +376,7 @@ def build_recognition_svg(char: str = "中") -> str:
   </g>
 
   <!-- Decorative metrics readout (bottom) -->
-  <g transform="translate(40, 575)" font-size="8" fill="#3a5474" letter-spacing="2">
+  <g transform="translate(40, 575)" font-size="8" fill="#6a85a8" letter-spacing="2">
     <text x="0" y="0">SYS · OBFUSCATED-CJK-OCR · CASCADE · v1</text>
     <text x="1120" y="0" text-anchor="end">ACCURACY ≈ 99.96%  ·  LATENCY ≈ 2-4 ms</text>
   </g>
@@ -402,7 +405,7 @@ def build_training_svg(sample_chars: str = "一中山木水火土") -> str:
       {cells}
       <text x="{x + 36}" y="120" text-anchor="middle" font-size="32" font-family="serif"
             fill="#a0d8ff" filter="url(#glowSoft)">{ch}</text>
-      <text x="{x + 36}" y="138" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+      <text x="{x + 36}" y="138" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
         U+{ord(ch):04X}
       </text>
     </g>'''
@@ -416,23 +419,26 @@ def build_training_svg(sample_chars: str = "一中山木水火土") -> str:
 
   <rect width="1200" height="460" fill="url(#bgGrad)"/>
   <rect width="1200" height="460" fill="url(#gridPattern)"/>
+  <!-- Outer frame — makes the SVG stand out from any host page background -->
+  <rect x="1.5" y="1.5" width="1197" height="457" fill="none"
+        stroke="#9a7440" stroke-width="2" opacity="0.85"/>
 
   <!-- Header -->
   <text x="600" y="42" text-anchor="middle" font-size="11" fill="#ffaa33"
-        letter-spacing="6" opacity="0.75">
+        letter-spacing="6" opacity="0.85">
     [  R E F E R E N C E   T A B L E   B U I L D  ]
   </text>
-  <line x1="100" y1="58" x2="1100" y2="58" stroke="#3a2a10" stroke-width="1"/>
+  <line x1="100" y1="58" x2="1100" y2="58" stroke="#5c4220" stroke-width="1"/>
 
   <!-- ========== STAGE 1: SOURCE FONT ========== -->
   <g transform="translate(30, 90)">
-    <text x="100" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="100" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       01  //  REFERENCE  FONT
     </text>
-    <line x1="20" y1="35" x2="180" y2="35" stroke="#3a2a10"/>
+    <line x1="20" y1="35" x2="180" y2="35" stroke="#5c4220"/>
 
     <ellipse cx="100" cy="155" rx="90" ry="80" fill="url(#amberRadial)"/>
-    <rect x="40" y="80" width="120" height="160" fill="#1a1208" stroke="#ffaa33"
+    <rect x="40" y="80" width="120" height="160" fill="#2c1e0e" stroke="#ffaa33"
           stroke-width="0.8" stroke-opacity="0.6"/>
     {corner_brackets(40, 80, 120, 160, "#ffaa33", size=10)}
 
@@ -458,16 +464,16 @@ def build_training_svg(sample_chars: str = "一中山木水火土") -> str:
 
   <!-- ========== STAGE 2: PER-CODEPOINT ========== -->
   <g transform="translate(290, 90)">
-    <text x="280" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="280" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       02  //  RENDER  +  GRID  EXTRACTION  ·  U+4E00 .. U+9FFF
     </text>
-    <line x1="40" y1="35" x2="520" y2="35" stroke="#0e2440"/>
+    <line x1="40" y1="35" x2="520" y2="35" stroke="#284260"/>
 
     <g transform="translate(0, 60)">
       {samples_svg}
     </g>
 
-    <text x="280" y="245" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="280" y="245" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       … repeated for every CJK codepoint  ·  ~30 000 entries  ·  ~60 s wall time
     </text>
   </g>
@@ -483,13 +489,13 @@ def build_training_svg(sample_chars: str = "一中山木水火土") -> str:
 
   <!-- ========== STAGE 3: OUTPUT ARCHIVE ========== -->
   <g transform="translate(920, 90)">
-    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#5a7c9c" letter-spacing="3">
+    <text x="120" y="25" text-anchor="middle" font-size="9" fill="#8ba8cc" letter-spacing="3">
       03  //  REFERENCE  ARCHIVE
     </text>
-    <line x1="0" y1="35" x2="240" y2="35" stroke="#0e2440"/>
+    <line x1="0" y1="35" x2="240" y2="35" stroke="#284260"/>
 
     <ellipse cx="120" cy="155" rx="100" ry="80" fill="url(#cyanRadial)"/>
-    <rect x="40" y="80" width="160" height="160" fill="#080d1c" stroke="#00d4ff"
+    <rect x="40" y="80" width="160" height="160" fill="#0c1830" stroke="#00d4ff"
           stroke-width="0.8" stroke-opacity="0.6"/>
     {corner_brackets(40, 80, 160, 160, "#00d4ff", size=10)}
 
@@ -499,13 +505,13 @@ def build_training_svg(sample_chars: str = "一中山木水火土") -> str:
     <text x="120" y="195" text-anchor="middle" font-size="11" fill="#a0d8ff" letter-spacing="2">
       ref_tables.npz
     </text>
-    <text x="120" y="213" text-anchor="middle" font-size="8" fill="#5a7c9c" letter-spacing="2">
+    <text x="120" y="213" text-anchor="middle" font-size="8" fill="#8ba8cc" letter-spacing="2">
       ~30k entries  ·  ~30 MB
     </text>
   </g>
 
   <!-- Footer -->
-  <g transform="translate(40, 425)" font-size="8" fill="#3a5474" letter-spacing="2">
+  <g transform="translate(40, 425)" font-size="8" fill="#6a85a8" letter-spacing="2">
     <text x="0" y="0">BUILD · OBFUSCATED-CJK-OCR · ONE-TIME · OFFLINE</text>
     <text x="1120" y="0" text-anchor="end">12×12 OCCUPANCY · 16×16 DENSITY</text>
   </g>
